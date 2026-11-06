@@ -1,0 +1,20 @@
+[
+  {
+    "vod_id": 1001,
+    "vod_name": "流浪地球 4K新",
+    "vod_pic": "https://example.com",
+    "vod_play_url": "高清正片$https://example.com"
+  },
+  {
+    "vod_id": 1002,
+    "vod_name": "飞驰人生 赛车特辑",
+    "vod_pic": "https://example.com",
+    "vod_play_url": "1080P$https://example.com"
+  },
+  {
+    "vod_id": 1003,
+    "vod_name": "红海行动 动作巨制",
+    "vod_pic": "https://example.com",
+    "vod_play_url": "蓝光原生$https://example.com"
+  }
+]
