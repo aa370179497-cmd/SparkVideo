@@ -20,6 +20,18 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         android:layout_marginTop="60dp" />
+    <!-- 🎬 核心：安卓原生视频播放窗口（放映厅） -->
+    <!-- 🎬 ExoPlayer 万能影院放映视窗 -->
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/playerView"
+        android:layout_width="match_parent"
+        android:layout_height="240dp"
+        android:background="#000000"
+        app:layout_constraintTop_toBottomOf="@id/tvProjectTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp" />
+
 
     <!-- 提示标签 -->
     <TextView
@@ -29,10 +41,10 @@
         android:text="当前解析到的影视剧集："
         android:textColor="#888888"
         android:textSize="16sp"
-        app:layout_constraintTop_toBottomOf="@id/tvProjectTitle"
+        app:layout_constraintTop_toBottomOf="@id/playerView"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="50dp" />
+        android:layout_marginTop="20dp" />
 
     <!-- 动态显示电影名字的文本框 -->
     <TextView
